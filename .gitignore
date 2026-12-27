@@ -1,0 +1,8 @@
+# company data must never reach GitHub
+*.xlsx
+*.xls
+*.csv
+!dummy_kanban.xlsx
+__pycache__/
+.pytest_cache/
+.streamlit/secrets.toml
